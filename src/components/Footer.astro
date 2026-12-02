@@ -29,7 +29,7 @@ const legalLinks = [
 
 <footer style="background: var(--navy); color: oklch(0.85 0.01 210);">
   <!-- Main footer -->
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24">
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12" style="border-bottom: 1px solid oklch(1 0 0 / 0.12);">
 
       <!-- Brand col -->
@@ -177,10 +177,20 @@ const legalLinks = [
       </div>
     </div>
 
-    <!-- Bottom bar -->
-    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p class="text-xs text-center sm:text-left" style="color: oklch(0.75 0.01 210);">
-        © {new Date().getFullYear()} Fundación Por Un Mundo Mejor · Córdoba, Argentina · Todos los derechos reservados.
+        <!-- Bottom bar -->
+    <div class="pt-8 flex flex-col lg:flex-row items-center justify-between gap-4 text-xs lg:pr-24">
+      <p class="text-center lg:text-left lg:whitespace-nowrap" style="color: oklch(0.75 0.01 210);">
+        © {new Date().getFullYear()} Fundación Por Un Mundo Mejor · Todos los derechos reservados.
+      </p>
+      <p class="text-center lg:whitespace-nowrap" style="color: oklch(0.75 0.01 210);">
+        Diseño y desarrollo web:
+        <a
+          href="https://mafetech.net/?utm_source=fundacion-mundo-mejor&utm_medium=referral&utm_campaign=credito-footer"
+          target="_blank"
+          rel="noopener"
+          class="font-semibold hover:underline underline-offset-4"
+          style="color: var(--mint);"
+        >MafeTech</a>
       </p>
       <div class="flex flex-wrap items-center justify-center gap-4">
         {legalLinks.map((link) => (
