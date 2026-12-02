@@ -13,7 +13,8 @@ export default {
         muted:       'var(--muted)',
         accent:      'var(--accent)',
         sand:        'var(--sand)',
-        mint:        'var(--mint)',
+        mint: 'var(--mint)',
+        'mint-fg':   'var(--mint-text)',
         navy:        'var(--navy)',
 
         // Primary — with opacity modifier support (Tailwind v3 pattern)
